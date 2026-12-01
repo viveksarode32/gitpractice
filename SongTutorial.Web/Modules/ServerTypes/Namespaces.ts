@@ -1,0 +1,12 @@
+﻿export const AdministrationNS: "SongTutorial.Administration" = "SongTutorial.Administration";
+export const nsAdministration: "SongTutorial.Administration." = "SongTutorial.Administration.";
+export const DefaultNS: "SongTutorial.Default" = "SongTutorial.Default";
+export const nsDefault: "SongTutorial.Default." = "SongTutorial.Default.";
+export const MembershipNS: "SongTutorial.Membership" = "SongTutorial.Membership";
+export const nsMembership: "SongTutorial.Membership." = "SongTutorial.Membership.";
+export const MovieNS: "SongTutorial.Movie" = "SongTutorial.Movie";
+export const nsMovie: "SongTutorial.Movie." = "SongTutorial.Movie.";
+export const SongTutorialNS: "SongTutorial" = "SongTutorial";
+export const nsSongTutorial: "SongTutorial." = "SongTutorial.";
+export const SportNS: "SongTutorial.Sport" = "SongTutorial.Sport";
+export const nsSport: "SongTutorial.Sport." = "SongTutorial.Sport.";
