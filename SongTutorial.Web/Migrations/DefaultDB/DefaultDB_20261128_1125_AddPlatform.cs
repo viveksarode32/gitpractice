@@ -10,7 +10,6 @@ public class DefaultDB_20261128_1125_AddPlatform
     {
         Alter.Table("Song")
             .AddColumn("Platform")
-            .AsString(255)
-            .Nullable();
+            .AsString(255);
     }
 }
