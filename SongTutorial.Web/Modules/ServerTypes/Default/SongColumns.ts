@@ -9,6 +9,7 @@ export interface SongColumns {
     Album: Column<SongRow>;
     ReleaseDate: Column<SongRow>;
     Platform: Column<SongRow>;
+    Duration: Column<SongRow>;
 }
 
 export class SongColumns extends ColumnsBase<SongRow> {

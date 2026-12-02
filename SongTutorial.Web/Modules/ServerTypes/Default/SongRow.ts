@@ -7,6 +7,7 @@ export interface SongRow {
     Album?: string;
     ReleaseDate?: string;
     Platform?: string;
+    Duration?: number;
 }
 
 export abstract class SongRow {

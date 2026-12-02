@@ -10,5 +10,6 @@ public class SongForm
     public DateTime? ReleaseDate { get; set; }
 
     public string Platform { get; set; }
+    public int? Duration { get; set; }
 
 }

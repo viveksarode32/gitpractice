@@ -11,7 +11,8 @@ public class SongColumns
     public string? Artist { get; set; }
     public string? Album { get; set; }
 
-    [Width(200)]
     public DateTime? ReleaseDate { get; set; }
     public string Platform { get; set; }
+   
+    public int? Duration { get; set; }
 }

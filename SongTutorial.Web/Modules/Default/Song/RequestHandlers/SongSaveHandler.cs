@@ -11,6 +11,7 @@ public class SongSaveHandler(IRequestContext context) :
     SaveRequestHandlerAsync<MyRow, SaveRequest<MyRow>, SaveResponse>(context),
     ISongSaveHandler
 {
+    // Duplicate and Duration validation
     protected override async Task ValidateRequestAsync(
         CancellationToken cancellationToken = default)
     {
@@ -30,6 +31,24 @@ public class SongSaveHandler(IRequestContext context) :
         {
             throw new ValidationError(
                 "A song with this title and artist already exists.");
+        }
+
+        if (Row.Duration.HasValue && Row.Duration.Value < 0)
+        {
+            throw new ValidationError(
+                "Duration cannot be negative.");
+        }
+    }
+
+    // Automatically assign default Platform
+    protected override async Task BeforeSaveAsync(
+        CancellationToken cancellationToken = default)
+    {
+        await base.BeforeSaveAsync(cancellationToken);
+
+        if (IsCreate && string.IsNullOrWhiteSpace(Row.Platform))
+        {
+            Row.Platform = "Spotify";
         }
     }
 }

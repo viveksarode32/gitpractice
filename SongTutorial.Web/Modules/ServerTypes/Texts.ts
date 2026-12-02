@@ -117,6 +117,7 @@ namespace texts {
                 export function asTry(): typeof Song;
                 export const Album: string;
                 export const Artist: string;
+                export const Duration: string;
                 export const EntityPlural: string;
                 export const EntitySingular: string;
                 export const Id: string;

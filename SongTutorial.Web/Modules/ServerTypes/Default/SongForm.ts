@@ -1,4 +1,4 @@
-﻿import { DateEditor, initFormType, PrefixedContext, StringEditor } from "@serenity-is/corelib";
+﻿import { DateEditor, initFormType, IntegerEditor, PrefixedContext, StringEditor } from "@serenity-is/corelib";
 
 export interface SongForm {
     Title: StringEditor;
@@ -6,6 +6,7 @@ export interface SongForm {
     Album: StringEditor;
     ReleaseDate: DateEditor;
     Platform: StringEditor;
+    Duration: IntegerEditor;
 }
 
 export class SongForm extends PrefixedContext {
@@ -23,7 +24,8 @@ export class SongForm extends PrefixedContext {
                 'Artist', StringEditor,
                 'Album', StringEditor,
                 'ReleaseDate', DateEditor,
-                'Platform', StringEditor
+                'Platform', StringEditor,
+                'Duration', IntegerEditor
             ]);
         }
     }

@@ -27,6 +27,13 @@ public sealed class SongRow : Row<SongRow.RowFields>, IIdRow, INameRow
     [DisplayText("Platform"), Size(255), QuickSearch]
     public string? Platform { get => fields.Platform[this]; set => fields.Platform[this] = value; }
 
+    [DisplayText("Duration (Seconds)")]
+    public int? Duration
+    {
+        get => fields.Duration[this];
+        set => fields.Duration[this] = value;
+    }
+
     public class RowFields : RowFieldsBase
     {
         public Int32Field Id = null!;
@@ -37,5 +44,7 @@ public sealed class SongRow : Row<SongRow.RowFields>, IIdRow, INameRow
 
         // New field
         public StringField Platform = null!;
+
+        public Int32Field Duration = null!;
     }
 }
