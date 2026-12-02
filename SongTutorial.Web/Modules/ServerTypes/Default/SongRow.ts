@@ -1,4 +1,4 @@
-﻿import { fieldsProxy } from "@serenity-is/corelib";
+import { fieldsProxy } from "@serenity-is/corelib";
 
 export interface SongRow {
     Id?: number;
@@ -8,6 +8,7 @@ export interface SongRow {
     ReleaseDate?: string;
     Platform?: string;
     Duration?: number;
+    YouTubeUrl?: string;
 }
 
 export abstract class SongRow {

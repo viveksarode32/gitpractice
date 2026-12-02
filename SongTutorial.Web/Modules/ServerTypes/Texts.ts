@@ -124,6 +124,7 @@ namespace texts {
                 export const Platform: string;
                 export const ReleaseDate: string;
                 export const Title: string;
+                export const YouTubeUrl: string;
             }
         }
         namespace Movie {

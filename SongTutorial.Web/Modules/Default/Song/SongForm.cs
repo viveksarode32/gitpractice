@@ -11,5 +11,5 @@ public class SongForm
 
     public string Platform { get; set; }
     public int? Duration { get; set; }
-
+    public string? YouTubeUrl { get; set; }
 }

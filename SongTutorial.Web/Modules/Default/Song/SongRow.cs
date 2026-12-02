@@ -1,4 +1,3 @@
-
 namespace SongTutorial.Default;
 
 [ConnectionKey("Default"), Module("Default"), TableName("Song")]
@@ -23,7 +22,6 @@ public sealed class SongRow : Row<SongRow.RowFields>, IIdRow, INameRow
     [DisplayText("Release Date")]
     public DateTime? ReleaseDate { get => fields.ReleaseDate[this]; set => fields.ReleaseDate[this] = value; }
 
-    // New property
     [DisplayText("Platform"), Size(255), QuickSearch]
     public string? Platform { get => fields.Platform[this]; set => fields.Platform[this] = value; }
 
@@ -34,6 +32,13 @@ public sealed class SongRow : Row<SongRow.RowFields>, IIdRow, INameRow
         set => fields.Duration[this] = value;
     }
 
+    [DisplayText("YouTube Link"), Size(500)]
+    public string? YouTubeUrl
+    {
+        get => fields.YouTubeUrl[this];
+        set => fields.YouTubeUrl[this] = value;
+    }
+
     public class RowFields : RowFieldsBase
     {
         public Int32Field Id = null!;
@@ -41,10 +46,8 @@ public sealed class SongRow : Row<SongRow.RowFields>, IIdRow, INameRow
         public StringField Artist = null!;
         public StringField Album = null!;
         public DateTimeField ReleaseDate = null!;
-
-        // New field
         public StringField Platform = null!;
-
         public Int32Field Duration = null!;
+        public StringField YouTubeUrl = null!;
     }
 }
